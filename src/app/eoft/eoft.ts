@@ -17,12 +17,12 @@ import {
 } from '@fortawesome/free-solid-svg-icons';
 
 @Component({
-  selector: 'app-forest',
+  selector: 'app-eoft',
   imports: [SceneComponent, FontAwesomeModule],
-  templateUrl: './forest.html',
-  styleUrl: './forest.scss',
+  templateUrl: './eoft.html',
+  styleUrl: './eoft.scss',
 })
-export class ForestComponent implements OnInit {
+export class EoftComponent implements OnInit {
   scene!: Scene;
 
   ngOnInit(): void {

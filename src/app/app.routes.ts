@@ -2,7 +2,7 @@ import { Routes } from '@angular/router';
 
 export const routes: Routes = [
   {
-    path: 'willkommen',
+    path: 'happy-birthday',
     loadComponent: () => import('./welcome/welcome').then((c) => c.WelcomeComponent),
   },
   { path: '', redirectTo: '/willkommen', pathMatch: 'full' },
@@ -15,44 +15,46 @@ export const routes: Routes = [
     loadComponent: () => import('./map/map').then((m) => m.MapComponent),
   },
   {
-    path: 'kirche',
-    loadComponent: () => import('./church/church').then((m) => m.ChurchComponent),
+    path: 'tandemsprung',
+    loadComponent: () => import('./tandemsprung/tandemsprung').then((m) => m.TandemsprungComponent),
   },
   {
-    path: 'wald',
-    loadComponent: () => import('./forest/forest').then((m) => m.ForestComponent),
+    path: 'eoft',
+    loadComponent: () => import('./eoft/eoft').then((m) => m.EoftComponent),
   },
   {
-    path: 'siedlung',
-    loadComponent: () => import('./igloo/igloo').then((m) => m.IglooComponent),
+    path: 'reisemesse',
+    loadComponent: () => import('./reisemesse/reisemesse').then((m) => m.ReisemesseComponent),
   },
   {
-    path: 'zoo',
-    loadComponent: () => import('./zoo/zoo').then((m) => m.ZooComponent),
+    path: 'oelmassage',
+    loadComponent: () => import('./oelmassage/oelmassage').then((m) => m.OelmassageComponent),
   },
   {
-    path: 'eislaufen',
-    loadComponent: () => import('./ice-skating/ice-skating').then((m) => m.IceSkatingComponent),
+    path: 'die-toten-hosen',
+    loadComponent: () =>
+      import('./die-toten-hosen/die-toten-hosen').then((m) => m.DieTotenHosenComponent),
   },
   {
-    path: 'seilbahn',
-    loadComponent: () => import('./cableway/cableway').then((m) => m.CablewayComponent),
+    path: 'polterabend',
+    loadComponent: () => import('./polterabend/polterabend').then((m) => m.PolterabendComponent),
   },
   {
-    path: 'theater',
-    loadComponent: () => import('./theater/theater').then((m) => m.TheaterComponent),
+    path: 'flitterwochen',
+    loadComponent: () =>
+      import('./flitterwochen/flitterwochen').then((m) => m.FlitterwochenComponent),
   },
   {
-    path: 'bar',
-    loadComponent: () => import('./bar/bar').then((m) => m.Bar),
+    path: 'tanzkurs',
+    loadComponent: () => import('./tanzkurs/tanzkurs').then((m) => m.TanzkursComponent),
   },
   {
-    path: 'schwimmbad',
-    loadComponent: () => import('./pool/pool').then((m) => m.PoolComponent),
+    path: 'musikabend',
+    loadComponent: () => import('./musikabend/musikabend').then((m) => m.MusikabendComponent),
   },
   {
-    path: 'hotel',
-    loadComponent: () => import('./hotel/hotel').then((m) => m.HotelComponent),
+    path: 'hochzeit',
+    loadComponent: () => import('./hochzeit/hochzeit').then((m) => m.HochzeitComponent),
   },
-  { path: '**', redirectTo: '/willkommen', pathMatch: 'full' },
+  { path: '**', redirectTo: '/happy-birthday', pathMatch: 'full' },
 ];

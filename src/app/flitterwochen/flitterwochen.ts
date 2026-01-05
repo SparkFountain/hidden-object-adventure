@@ -17,17 +17,17 @@ import {
 } from '@fortawesome/free-solid-svg-icons';
 
 @Component({
-  selector: 'app-theater',
+  selector: 'app-flitterwochen',
   imports: [SceneComponent, FontAwesomeModule],
-  templateUrl: './theater.html',
-  styleUrl: './theater.scss',
+  templateUrl: './flitterwochen.html',
+  styleUrl: './flitterwochen.scss',
 })
-export class TheaterComponent implements OnInit {
+export class FlitterwochenComponent implements OnInit {
   scene!: Scene;
 
   ngOnInit(): void {
     this.scene = {
-      name: 'Theater',
+      name: 'Flitterwochen',
       backgroundUrl: 'theater.jpg',
       objects: [
         {

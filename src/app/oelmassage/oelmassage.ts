@@ -17,12 +17,12 @@ import {
 import { SceneComponent } from '../scene/scene';
 
 @Component({
-  selector: 'app-zoo',
+  selector: 'app-oelmassage',
   imports: [SceneComponent, FontAwesomeModule],
-  templateUrl: './zoo.html',
-  styleUrl: './zoo.scss',
+  templateUrl: './oelmassage.html',
+  styleUrl: './oelmassage.scss',
 })
-export class ZooComponent implements OnInit {
+export class OelmassageComponent implements OnInit {
   scene!: Scene;
 
   ngOnInit(): void {

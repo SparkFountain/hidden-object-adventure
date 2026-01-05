@@ -17,19 +17,19 @@ import {
 } from '@fortawesome/free-solid-svg-icons';
 
 @Component({
-  selector: 'app-bar',
+  selector: 'app-tanzkurs',
   imports: [SceneComponent, FontAwesomeModule],
-  templateUrl: './bar.html',
-  styleUrl: './bar.scss',
+  templateUrl: './tanzkurs.html',
+  styleUrl: './tanzkurs.scss',
 })
-export class Bar implements OnInit {
+export class TanzkursComponent implements OnInit {
   scene!: Scene;
 
   faMartiniGlassCitrus = faMartiniGlassCitrus;
 
   ngOnInit(): void {
     this.scene = {
-      name: 'Bar',
+      name: 'Tanzkurs',
       backgroundUrl: 'bar.jpg',
       objects: [
         {

@@ -17,12 +17,12 @@ import {
 } from '@fortawesome/free-solid-svg-icons';
 
 @Component({
-  selector: 'app-ice-skating',
+  selector: 'app-die-toten-hosen',
   imports: [SceneComponent, FontAwesomeModule],
-  templateUrl: './ice-skating.html',
-  styleUrl: './ice-skating.scss',
+  templateUrl: './die-toten-hosen.html',
+  styleUrl: './die-toten-hosen.scss',
 })
-export class IceSkatingComponent implements OnInit {
+export class DieTotenHosenComponent implements OnInit {
   scene!: Scene;
 
   ngOnInit(): void {

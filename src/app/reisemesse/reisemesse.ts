@@ -19,10 +19,10 @@ import {
 @Component({
   selector: 'app-igloo',
   imports: [SceneComponent, FontAwesomeModule],
-  templateUrl: './igloo.html',
-  styleUrl: './igloo.scss',
+  templateUrl: './reisemesse.html',
+  styleUrl: './reisemesse.scss',
 })
-export class IglooComponent implements OnInit {
+export class ReisemesseComponent implements OnInit {
   scene!: Scene;
 
   ngOnInit(): void {

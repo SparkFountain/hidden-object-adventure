@@ -5,7 +5,7 @@ import { RouterModule } from '@angular/router';
 
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import {
-  faPlayCircle,
+  faCakeCandles,
   faHome,
   faCloud,
   faSun,
@@ -25,7 +25,7 @@ export class WelcomeComponent implements OnInit {
   scene!: Scene;
 
   // FontAwesome icons
-  faPlayCircle = faPlayCircle;
+  faCakeCandles = faCakeCandles;
 
   ngOnInit(): void {
     this.scene = {

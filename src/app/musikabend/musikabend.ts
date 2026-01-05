@@ -17,17 +17,17 @@ import {
 } from '@fortawesome/free-solid-svg-icons';
 
 @Component({
-  selector: 'app-pool',
+  selector: 'app-musikabend',
   imports: [SceneComponent, FontAwesomeModule],
-  templateUrl: './pool.html',
-  styleUrl: './pool.scss',
+  templateUrl: './musikabend.html',
+  styleUrl: './musikabend.scss',
 })
-export class PoolComponent implements OnInit {
+export class MusikabendComponent implements OnInit {
   scene!: Scene;
 
   ngOnInit(): void {
     this.scene = {
-      name: 'Schwimmbad',
+      name: 'Musikabend',
       backgroundUrl: 'pool.jpg',
       objects: [
         {

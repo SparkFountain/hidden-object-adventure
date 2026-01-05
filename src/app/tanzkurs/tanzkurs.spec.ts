@@ -1,18 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Igloo } from './igloo';
+import { TanzkursComponent } from './tanzkurs';
 
-describe('Igloo', () => {
-  let component: Igloo;
-  let fixture: ComponentFixture<Igloo>;
+describe('Bar', () => {
+  let component: TanzkursComponent;
+  let fixture: ComponentFixture<TanzkursComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Igloo]
-    })
-    .compileComponents();
+      imports: [TanzkursComponent],
+    }).compileComponents();
 
-    fixture = TestBed.createComponent(Igloo);
+    fixture = TestBed.createComponent(TanzkursComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

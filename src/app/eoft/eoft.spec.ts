@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Forest } from './forest';
+import { Forest } from './eoft';
 
 describe('Forest', () => {
   let component: Forest;
@@ -8,9 +8,8 @@ describe('Forest', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Forest]
-    })
-    .compileComponents();
+      imports: [Forest],
+    }).compileComponents();
 
     fixture = TestBed.createComponent(Forest);
     component = fixture.componentInstance;

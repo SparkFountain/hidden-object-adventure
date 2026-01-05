@@ -3,16 +3,18 @@ import { RouterModule } from '@angular/router';
 
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import {
-  faChurch,
+  faParachuteBox,
+  faChampagneGlasses,
+  faPeopleCarryBox,
+  faGuitar,
+  faSpa,
+  faRing,
+  faUmbrellaBeach,
+  faSkull,
   faTree,
-  faIgloo,
-  faPaw,
-  faSkating,
-  faTram,
-  faTheaterMasks,
-  faGlassCheers,
-  faSwimmer,
-  faHotel,
+  faPersonBiking,
+  faPersonRunning,
+  faPlaneDeparture,
 } from '@fortawesome/free-solid-svg-icons';
 
 @Component({
@@ -23,14 +25,16 @@ import {
 })
 export class MapComponent {
   // FontAwesome icons
-  faChurch = faChurch;
+  faParachuteBox = faParachuteBox;
+  faChampagneGlasses = faChampagneGlasses;
+  faPeopleCarryBox = faPeopleCarryBox;
+  faGuitar = faGuitar;
+  faSpa = faSpa;
+  faRing = faRing;
+  faUmbrellaBeach = faUmbrellaBeach;
+  faSkull = faSkull;
   faTree = faTree;
-  faIgloo = faIgloo;
-  faPaw = faPaw;
-  faSkating = faSkating;
-  faTram = faTram;
-  faTheaterMasks = faTheaterMasks;
-  faGlassCheers = faGlassCheers;
-  faSwimmer = faSwimmer;
-  faHotel = faHotel;
+  faPersonBiking = faPersonBiking;
+  faPersonRunning = faPersonRunning;
+  faPlaneDeparture = faPlaneDeparture;
 }

@@ -17,12 +17,12 @@ import {
 } from '@fortawesome/free-solid-svg-icons';
 
 @Component({
-  selector: 'app-cableway',
+  selector: 'app-polterabend',
   imports: [SceneComponent, FontAwesomeModule],
-  templateUrl: './cableway.html',
-  styleUrl: './cableway.scss',
+  templateUrl: './polterabend.html',
+  styleUrl: './polterabend.scss',
 })
-export class CablewayComponent implements OnInit {
+export class PolterabendComponent implements OnInit {
   scene!: Scene;
 
   ngOnInit(): void {

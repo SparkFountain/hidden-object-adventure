@@ -1,18 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Pool } from './pool';
+import { Cableway } from './polterabend';
 
-describe('Pool', () => {
-  let component: Pool;
-  let fixture: ComponentFixture<Pool>;
+describe('Cableway', () => {
+  let component: Cableway;
+  let fixture: ComponentFixture<Cableway>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Pool]
-    })
-    .compileComponents();
+      imports: [Cableway],
+    }).compileComponents();
 
-    fixture = TestBed.createComponent(Pool);
+    fixture = TestBed.createComponent(Cableway);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

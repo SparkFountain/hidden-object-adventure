@@ -20,10 +20,10 @@ import { faItunesNote } from '@fortawesome/free-brands-svg-icons';
 @Component({
   selector: 'app-church',
   imports: [SceneComponent, FontAwesomeModule],
-  templateUrl: './church.html',
-  styleUrl: './church.scss',
+  templateUrl: './tandemsprung.html',
+  styleUrl: './tandemsprung.scss',
 })
-export class ChurchComponent implements OnInit {
+export class TandemsprungComponent implements OnInit {
   scene!: Scene;
   words!: string[];
 

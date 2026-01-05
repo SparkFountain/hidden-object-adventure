@@ -1,49 +1,111 @@
-
 <div class="container">
   <div class="absolute">
-    <h1>Übersichtskarte</h1>
+    <h1>Dein 2026 wartet:</h1>
 
-    <fa-icon [icon]="faChurch" size="2x" class="icon-church red-dark circle-shadow-dark animate__bounceIn"
-      routerLink="/kirche" />
-    <span class="label church red-dark animate__bounceIn" routerLink="/kirche">Kirche</span>
+    <fa-icon
+      [icon]="faParachuteBox"
+      size="2x"
+      class="icon-tandemsprung red-dark circle-shadow-dark animate__bounceIn"
+      routerLink="/tandemsprung"
+    />
+    <span class="label tandemsprung red-dark animate__bounceIn" routerLink="/tandemsprung"
+      >Tandemsprung</span
+    >
 
-    <fa-icon [icon]="faTree" size="2x" class="tree1 green-dark circle-shadow-light animate__bounceIn"
-      routerLink="/wald" />
-    <fa-icon [icon]="faTree" size="1x" class="tree2 green-dark circle-shadow-light animate__bounceIn"
-      routerLink="/wald" />
-    <fa-icon [icon]="faTree" size="2x" class="tree3 green-dark circle-shadow-light animate__bounceIn"
-      routerLink="/wald" />
-    <span class="label forest text-shadow-light animate__bounceIn" routerLink="/wald">Wald</span>
+    <fa-icon
+      [icon]="faTree"
+      size="2x"
+      class="tree1 green-dark circle-shadow-light animate__bounceIn"
+      routerLink="/eoft"
+    />
+    <fa-icon
+      [icon]="faPersonBiking"
+      size="1x"
+      class="tree2 green-dark circle-shadow-light animate__bounceIn"
+      routerLink="/eoft"
+    />
+    <fa-icon
+      [icon]="faPersonRunning"
+      size="2x"
+      class="tree3 green-dark circle-shadow-light animate__bounceIn"
+      routerLink="/eoft"
+    />
+    <span class="label forest text-shadow-light animate__bounceIn" routerLink="/eoft">EOFT</span>
 
-    <fa-icon [icon]="faIgloo" size="2x" class="icon-igloo circle-shadow-light animate__bounceIn"
-      routerLink="/siedlung" />
-    <span class="label igloo animate__bounceIn" routerLink="/siedlung">Siedlung</span>
+    <fa-icon
+      [icon]="faUmbrellaBeach"
+      size="2x"
+      class="icon-reisemesse circle-shadow-light animate__bounceIn"
+      routerLink="/reisemesse"
+    />
+    <span class="label reisemesse animate__bounceIn" routerLink="/reisemesse">Reisemesse</span>
 
-    <fa-icon [icon]="faPaw" size="2x" class="icon-paw grey circle-shadow-dark animate__bounceIn" routerLink="/zoo" />
-    <span class="label zoo text-shadow-dark animate__bounceIn" routerLink="/zoo">Zoo</span>
+    <fa-icon
+      [icon]="faSpa"
+      size="2x"
+      class="icon-oelmassage grey circle-shadow-dark animate__bounceIn"
+      routerLink="/oelmassage"
+    />
+    <span class="label oelmassage text-shadow-dark animate__bounceIn" routerLink="/oelmassage"
+      >Ölmassage</span
+    >
 
-    <fa-icon [icon]="faSkating" size="2x" class="icon-skating circle-shadow-dark animate__bounceIn"
-      routerLink="/eislaufen" />
-    <span class="label ice-skating animate__bounceIn" routerLink="/eislaufen">Eislaufen</span>
+    <fa-icon
+      [icon]="faSkull"
+      size="2x"
+      class="icon-die-toten-hosen circle-shadow-dark animate__bounceIn"
+      routerLink="/die-toten-hosen"
+    />
+    <span class="label die-toten-hosen animate__bounceIn" routerLink="/die-toten-hosen"
+      >Die&nbsp;Toten&nbsp;Hosen</span
+    >
 
-    <fa-icon [icon]="faTram" size="2x" class="icon-tram black circle-shadow-dark animate__bounceIn"
-      routerLink="/seilbahn" />
-    <span class="label cableway animate__bounceIn" routerLink="/seilbahn">Seilbahn</span>
+    <fa-icon
+      [icon]="faChampagneGlasses"
+      size="2x"
+      class="icon-tram black circle-shadow-dark animate__bounceIn"
+      routerLink="/polterabend"
+    />
+    <span class="label cableway animate__bounceIn" routerLink="/polterabend">Polterabend</span>
 
-    <fa-icon [icon]="faTheaterMasks" size="2x" class="icon-theater-masks green circle-shadow-dark animate__bounceIn"
-      routerLink="/theater" />
-    <span class="label theater text-shadow-dark animate__bounceIn" routerLink="/theater">Theater</span>
+    <fa-icon
+      [icon]="faPlaneDeparture"
+      size="2x"
+      class="icon-flitterwochen green circle-shadow-dark animate__bounceIn"
+      routerLink="/flitterwochen"
+    />
+    <span class="label flitterwochen text-shadow-dark animate__bounceIn" routerLink="/flitterwochen"
+      >Flitterwochen</span
+    >
 
-    <fa-icon [icon]="faGlassCheers" size="2x" class="icon-glass-cheers red circle-shadow-dark animate__bounceIn"
-      routerLink="/bar" />
-    <span class="label bar text-shadow-dark animate__bounceIn" routerLink="/bar">Bar</span>
+    <fa-icon
+      [icon]="faPeopleCarryBox"
+      size="2x"
+      class="icon-tanzkurs red circle-shadow-dark animate__bounceIn"
+      routerLink="/tanzkurs"
+    />
+    <span class="label tanzkurs text-shadow-dark animate__bounceIn" routerLink="/tanzkurs"
+      >Tanzkurs</span
+    >
 
-    <fa-icon [icon]="faSwimmer" size="2x" class="icon-swimmer black circle-shadow-dark animate__bounceIn"
-      routerLink="/schwimmbad" />
-    <span class="label pool text-shadow-dark animate__bounceIn" routerLink="/schwimmbad">Schwimmbad</span>
+    <fa-icon
+      [icon]="faGuitar"
+      size="2x"
+      class="icon-musikabend black circle-shadow-dark animate__bounceIn"
+      routerLink="/musikabend"
+    />
+    <span class="label musikabend text-shadow-dark animate__bounceIn" routerLink="/musikabend"
+      >Musikabend</span
+    >
 
-    <fa-icon [icon]="faHotel" size="2x" class="icon-hotel grey circle-shadow-dark animate__bounceIn"
-      routerLink="/hotel" />
-    <span class="label hotel text-shadow-dark animate__bounceIn" routerLink="/hotel">Hotel</span>
+    <fa-icon
+      [icon]="faRing"
+      size="2x"
+      class="icon-hochzeit grey circle-shadow-dark animate__bounceIn"
+      routerLink="/hochzeit"
+    />
+    <span class="label hochzeit text-shadow-dark animate__bounceIn" routerLink="/hochzeit"
+      >Hochzeit</span
+    >
   </div>
 </div>

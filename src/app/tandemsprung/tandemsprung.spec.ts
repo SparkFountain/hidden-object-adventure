@@ -1,18 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Cableway } from './cableway';
+import { Church } from './tandemsprung';
 
-describe('Cableway', () => {
-  let component: Cableway;
-  let fixture: ComponentFixture<Cableway>;
+describe('Church', () => {
+  let component: Church;
+  let fixture: ComponentFixture<Church>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Cableway]
-    })
-    .compileComponents();
+      imports: [Church],
+    }).compileComponents();
 
-    fixture = TestBed.createComponent(Cableway);
+    fixture = TestBed.createComponent(Church);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
