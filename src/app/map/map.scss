@@ -62,6 +62,7 @@ fa-icon {
 .reisemesse {
   top: 464px;
   left: 197px;
+  color: variables.$blue;
 }
 
 .icon-oelmassage {
@@ -71,7 +72,7 @@ fa-icon {
 .oelmassage {
   top: 374px;
   left: 250px;
-  color: variables.$grey;
+  color: variables.$black;
 }
 
 .icon-polterabend {
@@ -81,7 +82,7 @@ fa-icon {
 .polterabend {
   top: 114px;
   left: 44px;
-  color: variables.$black;
+  color: variables.$grey;
 }
 
 .icon-flitterwochen {
@@ -91,7 +92,7 @@ fa-icon {
 .flitterwochen {
   top: 306px;
   left: 140px;
-  color: variables.$green;
+  color: variables.$white;
 }
 
 .icon-tanzkurs {
@@ -101,7 +102,7 @@ fa-icon {
 .tanzkurs {
   top: 250px;
   left: 255px;
-  color: variables.$blue;
+  color: variables.$green;
 }
 
 .icon-musikabend {
@@ -111,7 +112,7 @@ fa-icon {
 .musikabend {
   top: 376px;
   left: 32px;
-  color: variables.$black;
+  color: variables.$green-dark;
 }
 
 .icon-hochzeit {
@@ -126,10 +127,10 @@ fa-icon {
 
 .icon-die-toten-hosen {
   top: 125px;
-  left: 200px;
+  left: 180px;
 }
 .die-toten-hosen {
   top: 160px;
-  left: 155px;
-  color: variables.$white;
+  left: 135px;
+  color: variables.$black;
 }

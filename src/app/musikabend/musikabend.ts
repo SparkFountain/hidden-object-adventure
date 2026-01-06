@@ -4,16 +4,13 @@ import { SceneComponent } from '../scene/scene';
 
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import {
-  faShower,
-  faTint,
-  faSwimmingPool,
-  faShip,
-  faHatCowboy,
-  faVolleyballBall,
-  faFish,
-  faCloudShowersHeavy,
-  faAnchor,
-  faLifeRing,
+  faDrum,
+  faPanorama,
+  faRadio,
+  faLightbulb,
+  faFireExtinguisher,
+  faCrosshairs,
+  faKey,
 } from '@fortawesome/free-solid-svg-icons';
 
 @Component({
@@ -31,109 +28,84 @@ export class MusikabendComponent implements OnInit {
       backgroundUrl: 'musikabend.jpg',
       objects: [
         {
-          name: 'Duschkopf',
-          icon: faShower,
-          size: '3x',
-          style: {
-            top: 180,
-            left: 82,
-          },
-          classes: ['circle-shadow-light'],
-        },
-        {
-          name: 'Wassertropfen',
-          icon: faTint,
-          size: '1x',
-          style: {
-            top: 196,
-            left: 262,
-          },
-          classes: ['green'],
-        },
-        {
-          name: 'Leiter',
-          icon: faSwimmingPool,
-          size: '3x',
-          style: {
-            top: 300,
-            left: 262,
-          },
-          classes: ['grey'],
-        },
-        {
-          name: 'Schiff',
-          icon: faShip,
+          name: 'Trommel',
+          icon: faDrum,
           size: '2x',
           style: {
-            top: 400,
-            left: 262,
-            transform: 'rotate(12deg)',
+            top: 157,
+            left: 222,
+            opacity: 0.33,
+          },
+          classes: ['blue', 'circle-shadow-light'],
+        },
+        {
+          name: 'Panorama-Bild',
+          icon: faPanorama,
+          size: '4x',
+          style: {
+            top: 35,
+            left: 132,
+            opacity: 0.5,
+          },
+          classes: ['grey', 'circle-shadow-dark'],
+        },
+        {
+          name: 'Radio',
+          icon: faRadio,
+          size: '1x',
+          style: {
+            top: 115,
+            left: 35,
+            opacity: 1,
+          },
+          classes: ['green-dark', 'circle-shadow-light'],
+        },
+        {
+          name: 'Glühbirne',
+          icon: faLightbulb,
+          size: '1x',
+          style: {
+            top: 79,
+            left: 74,
+            opacity: 0.7,
+          },
+          classes: ['white', 'circle-shadow-dark'],
+        },
+        {
+          name: 'Feuerlöscher',
+          icon: faFireExtinguisher,
+          size: '3x',
+          style: {
+            top: 380,
+            left: 274,
             opacity: 0.8,
+            transform: 'rotate(8deg)',
           },
           classes: ['blue-dark', 'circle-shadow-dark'],
         },
         {
-          name: 'Cowboyhut',
-          icon: faHatCowboy,
-          size: '1x',
-          style: {
-            top: 107,
-            left: 180,
-          },
-          classes: ['blue'],
-        },
-        {
-          name: 'Wasserball',
-          icon: faVolleyballBall,
+          name: 'Fadenkreuz',
+          icon: faCrosshairs,
           size: '2x',
           style: {
-            top: 299,
-            left: 88,
+            top: 295,
+            left: 51,
+            opacity: 1,
+            transform: 'rotate(352deg)',
+          },
+          classes: ['black', 'circle-shadow-light'],
+        },
+        {
+          name: 'Schlüssel',
+          icon: faKey,
+          size: '1x',
+          style: {
+            top: 428,
+            left: 177,
+            opacity: 1,
+            transform: 'rotate(199deg)',
           },
           classes: ['green-dark', 'circle-shadow-dark'],
-        },
-        {
-          name: 'Fisch',
-          icon: faFish,
-          size: '1x',
-          style: {
-            top: 432,
-            left: 88,
-            opacity: 0.4,
-          },
-          classes: ['black'],
-        },
-        {
-          name: 'Regenwolke',
-          icon: faCloudShowersHeavy,
-          size: '2x',
-          style: {
-            top: 10,
-            left: 188,
-          },
-          classes: ['grey', 'circle-shadow-light'],
-        },
-        {
-          name: 'Anker',
-          icon: faAnchor,
-          size: '1x',
-          style: {
-            top: 340,
-            left: 118,
-          },
-          classes: ['blue'],
-        },
-        {
-          name: 'Rettungsring',
-          icon: faLifeRing,
-          size: '3x',
-          style: {
-            top: 40,
-            left: 18,
-            opacity: 0.2,
-            transform: 'rotate(23deg)',
-          },
-          classes: ['blue'],
         },
       ],
     };

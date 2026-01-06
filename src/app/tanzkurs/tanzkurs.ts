@@ -4,16 +4,13 @@ import { SceneComponent } from '../scene/scene';
 
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import {
-  faMartiniGlassCitrus,
-  faBeerMugEmpty,
-  faWineBottle,
-  faWhiskeyGlass,
-  faLemon,
-  faDiceFour,
+  faTractor,
+  faUserAstronaut,
+  faSuitcaseRolling,
   faSmoking,
-  faBurger,
-  faFutbol,
-  faMoneyBill,
+  faCrown,
+  faEgg,
+  faHippo,
 } from '@fortawesome/free-solid-svg-icons';
 
 @Component({
@@ -25,124 +22,92 @@ import {
 export class TanzkursComponent implements OnInit {
   scene!: Scene;
 
-  faMartiniGlassCitrus = faMartiniGlassCitrus;
-
   ngOnInit(): void {
     this.scene = {
       name: 'Tanzkurs',
       backgroundUrl: 'tanzkurs.jpg',
       objects: [
         {
-          name: 'Cocktail',
-          icon: faMartiniGlassCitrus,
+          name: 'LKW',
+          icon: faTractor,
           size: '5x',
           style: {
-            top: 300,
-            left: 40,
-            opacity: 0.5,
+            top: 375,
+            left: 5,
+            opacity: 0.75,
           },
           classes: ['green-dark', 'circle-shadow-dark'],
         },
         {
-          name: 'Bierglas',
-          icon: faBeerMugEmpty,
-          size: '2x',
-          style: {
-            top: 210,
-            left: 197,
-            opacity: 0.66,
-          },
-          classes: ['grey'],
-        },
-        {
-          name: 'Weinflasche',
-          icon: faWineBottle,
+          name: 'Astronaut',
+          icon: faUserAstronaut,
           size: '3x',
           style: {
-            top: 40,
-            left: 236,
-            transform: 'rotate(-40deg)',
-          },
-          classes: ['blue-dark', 'circle-shadow-dark'],
-        },
-        {
-          name: 'Whiskey',
-          icon: faWhiskeyGlass,
-          size: '2x',
-          style: {
-            top: 404,
-            left: 192,
-            opacity: 0.5,
-          },
-          classes: ['black', 'circle-shadow-light'],
-        },
-        {
-          name: 'Zitrone',
-          icon: faLemon,
-          size: '1x',
-          style: {
-            top: 17,
-            left: 257,
-            opacity: 0.8,
-            transform: 'rotate(70deg)',
-          },
-          classes: ['white'],
-        },
-        {
-          name: 'Würfel',
-          icon: faDiceFour,
-          size: '2x',
-          style: {
-            top: 370,
-            left: 300,
-            transform: 'rotate(16deg)',
+            top: 68,
+            left: 140,
+            opacity: 0.66,
           },
           classes: ['white', 'circle-shadow-dark'],
+        },
+        {
+          name: 'Rollkoffer',
+          icon: faSuitcaseRolling,
+          size: '2x',
+          style: {
+            top: 358,
+            left: 263,
+            opacity: 1,
+            transform: 'rotate(7deg)',
+          },
+          classes: ['black', 'circle-shadow-light'],
         },
         {
           name: 'Zigarette',
           icon: faSmoking,
           size: '1x',
           style: {
-            top: 135,
-            left: 120,
-            transform: 'rotate(6deg)',
+            top: 209,
+            left: 240,
+            opacity: 0.8,
+            transform: 'rotate(330deg)',
           },
-          classes: ['black', 'circle-shadow-light'],
+          classes: ['white', 'circle-shadow-black'],
         },
         {
-          name: 'Hamburger',
-          icon: faBurger,
-          size: '6x',
+          name: 'Krone',
+          icon: faCrown,
+          size: '3x',
           style: {
-            top: 44,
-            left: 80,
-            opacity: 0.1,
+            top: 127,
+            left: 107,
+            opacity: 0.85,
+            transform: 'rotate(335deg)',
           },
-          classes: ['white'],
+          classes: ['blue', 'circle-shadow-light'],
         },
         {
-          name: 'Fußball',
-          icon: faFutbol,
+          name: 'Hühnerei',
+          icon: faEgg,
+          size: '3x',
+          style: {
+            top: 65,
+            left: 236,
+            opacity: 0.65,
+            transform: 'rotate(339deg)',
+          },
+          classes: ['grey', 'circle-shadow-dark'],
+        },
+        {
+          name: 'Nilpferd',
+          icon: faHippo,
           size: '1x',
           style: {
-            top: 282,
-            left: 198,
-            opacity: 0.91,
+            top: 354,
+            left: 118,
+            opacity: 0.55,
+            transform: 'rotate(285deg)',
           },
-          classes: ['black'],
-        },
-        {
-          name: 'Spielkarte',
-          icon: faMoneyBill,
-          size: '2x',
-          style: {
-            top: 338,
-            left: 208,
-            opacity: 0.5,
-            transform: 'rotate(103deg)',
-          },
-          classes: ['blue', 'circle-shadow-dark'],
+          classes: ['blue-dark', 'circle-shadow-dark'],
         },
       ],
     };
