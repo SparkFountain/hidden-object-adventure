@@ -27,8 +27,8 @@ export class OelmassageComponent implements OnInit {
 
   ngOnInit(): void {
     this.scene = {
-      name: 'Zoo',
-      backgroundUrl: 'zoo.jpg',
+      name: 'Ölmassage',
+      backgroundUrl: 'oelmassage.jpg',
       objects: [
         {
           name: 'Flusspferd',
@@ -39,7 +39,7 @@ export class OelmassageComponent implements OnInit {
             left: 300,
             transform: 'scale(-1,1)',
           },
-          classes: ['red-dark'],
+          classes: ['blue-dark'],
         },
         {
           name: 'Krähe',
@@ -92,7 +92,7 @@ export class OelmassageComponent implements OnInit {
             top: 410,
             left: 20,
           },
-          classes: ['red', 'circle-shadow-dark'],
+          classes: ['blue', 'circle-shadow-dark'],
         },
         {
           name: 'Katze',
@@ -137,7 +137,7 @@ export class OelmassageComponent implements OnInit {
             left: 282,
             transform: 'rotate(160deg)',
           },
-          classes: ['red-dark', 'circle-shadow-light'],
+          classes: ['blue-dark', 'circle-shadow-light'],
         },
       ],
     };

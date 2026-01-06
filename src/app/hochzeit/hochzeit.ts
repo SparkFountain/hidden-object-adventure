@@ -28,7 +28,7 @@ export class HochzeitComponent implements OnInit {
   ngOnInit(): void {
     this.scene = {
       name: 'Hochzeit',
-      backgroundUrl: 'hotel.jpg',
+      backgroundUrl: 'hochzeit.jpg',
       objects: [
         {
           name: 'Gitarre',
@@ -40,7 +40,7 @@ export class HochzeitComponent implements OnInit {
             transform: 'rotate(300deg)',
             opacity: 0.8,
           },
-          classes: ['red-dark', 'circle-shadow-dark'],
+          classes: ['blue-dark', 'circle-shadow-dark'],
         },
         {
           name: 'Koffer',
@@ -97,7 +97,7 @@ export class HochzeitComponent implements OnInit {
             transform: 'rotate(17deg)',
             opacity: 0.66,
           },
-          classes: ['red-dark'],
+          classes: ['blue-dark'],
         },
         {
           name: 'Büroklammer',

@@ -28,7 +28,7 @@ export class FlitterwochenComponent implements OnInit {
   ngOnInit(): void {
     this.scene = {
       name: 'Flitterwochen',
-      backgroundUrl: 'theater.jpg',
+      backgroundUrl: 'flitterwochen.jpg',
       objects: [
         {
           name: 'Umkleidekabine',
@@ -39,7 +39,7 @@ export class FlitterwochenComponent implements OnInit {
             left: 228,
             opacity: 0.7,
           },
-          classes: ['red-dark'],
+          classes: ['blue-dark'],
         },
         {
           name: 'Uhr',
@@ -69,7 +69,7 @@ export class FlitterwochenComponent implements OnInit {
             top: 334,
             left: 117,
           },
-          classes: ['red', 'circle-shadow-dark'],
+          classes: ['blue', 'circle-shadow-dark'],
         },
         {
           name: 'Stuhl',
@@ -91,7 +91,7 @@ export class FlitterwochenComponent implements OnInit {
             left: 128,
             opacity: 0.75,
           },
-          classes: ['red-dark'],
+          classes: ['blue-dark'],
         },
         {
           name: 'Detektiv',
@@ -114,7 +114,7 @@ export class FlitterwochenComponent implements OnInit {
             transform: 'scale(-1,1)',
             opacity: 0.3,
           },
-          classes: ['red'],
+          classes: ['blue'],
         },
         {
           name: 'Diamant',

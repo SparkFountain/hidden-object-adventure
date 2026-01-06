@@ -1,3 +1,4 @@
+@use '../../variables.scss';
 @import 'animate.css/animate.min.css';
 
 .container {
@@ -13,14 +14,11 @@
 
     padding-top: 30px;
     padding-bottom: 30px;
-
-    background: linear-gradient(217deg, rgb(255 0 0 / 0.8), transparent 70.71%),
-      linear-gradient(127deg, rgb(0 255 0 / 0.8), transparent 70.71%),
-      linear-gradient(336deg, rgb(0 0 255 / 0.8), transparent 70.71%);
   }
 
   p {
     font-size: 18px;
+    background: variables.$green-dark;
   }
 
   .anim-fix {

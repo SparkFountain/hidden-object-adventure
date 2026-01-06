@@ -28,7 +28,7 @@ export class MusikabendComponent implements OnInit {
   ngOnInit(): void {
     this.scene = {
       name: 'Musikabend',
-      backgroundUrl: 'pool.jpg',
+      backgroundUrl: 'musikabend.jpg',
       objects: [
         {
           name: 'Duschkopf',
@@ -70,7 +70,7 @@ export class MusikabendComponent implements OnInit {
             transform: 'rotate(12deg)',
             opacity: 0.8,
           },
-          classes: ['red-dark', 'circle-shadow-dark'],
+          classes: ['blue-dark', 'circle-shadow-dark'],
         },
         {
           name: 'Cowboyhut',
@@ -80,7 +80,7 @@ export class MusikabendComponent implements OnInit {
             top: 107,
             left: 180,
           },
-          classes: ['red'],
+          classes: ['blue'],
         },
         {
           name: 'Wasserball',
@@ -121,7 +121,7 @@ export class MusikabendComponent implements OnInit {
             top: 340,
             left: 118,
           },
-          classes: ['red'],
+          classes: ['blue'],
         },
         {
           name: 'Rettungsring',
@@ -133,7 +133,7 @@ export class MusikabendComponent implements OnInit {
             opacity: 0.2,
             transform: 'rotate(23deg)',
           },
-          classes: ['red'],
+          classes: ['blue'],
         },
       ],
     };

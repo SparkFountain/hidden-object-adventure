@@ -31,8 +31,8 @@ export class TandemsprungComponent implements OnInit {
     this.words = [];
 
     this.scene = {
-      name: 'Kirche',
-      backgroundUrl: 'church.jpg',
+      name: 'Tandemsprung',
+      backgroundUrl: 'tandemsprung.jpg',
       objects: [
         {
           name: 'Betende Person',
@@ -42,7 +42,7 @@ export class TandemsprungComponent implements OnInit {
             top: 410,
             left: 120,
           },
-          classes: ['red-dark', 'circle-shadow-dark'],
+          classes: ['blue-dark', 'circle-shadow-dark'],
         },
         {
           name: 'Bibel',
@@ -94,7 +94,7 @@ export class TandemsprungComponent implements OnInit {
             top: 220,
             left: 239,
           },
-          classes: ['red', 'circle-shadow-dark'],
+          classes: ['blue', 'circle-shadow-dark'],
         },
         {
           name: 'Kerzenständer',

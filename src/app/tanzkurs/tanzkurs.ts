@@ -30,7 +30,7 @@ export class TanzkursComponent implements OnInit {
   ngOnInit(): void {
     this.scene = {
       name: 'Tanzkurs',
-      backgroundUrl: 'bar.jpg',
+      backgroundUrl: 'tanzkurs.jpg',
       objects: [
         {
           name: 'Cocktail',
@@ -63,7 +63,7 @@ export class TanzkursComponent implements OnInit {
             left: 236,
             transform: 'rotate(-40deg)',
           },
-          classes: ['red-dark', 'circle-shadow-dark'],
+          classes: ['blue-dark', 'circle-shadow-dark'],
         },
         {
           name: 'Whiskey',
@@ -142,7 +142,7 @@ export class TanzkursComponent implements OnInit {
             opacity: 0.5,
             transform: 'rotate(103deg)',
           },
-          classes: ['red', 'circle-shadow-dark'],
+          classes: ['blue', 'circle-shadow-dark'],
         },
       ],
     };

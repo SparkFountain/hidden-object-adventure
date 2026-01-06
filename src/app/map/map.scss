@@ -37,16 +37,16 @@ fa-icon {
   left: 20px;
 }
 
-.tree1 {
+.tree {
   top: 80px;
   left: 277px;
 }
-.tree2 {
+.bike {
   top: 64px;
-  left: 297px;
+  left: 305px;
 }
-.tree3 {
-  top: 70px;
+.runner {
+  top: 80px;
   left: 310px;
 }
 .forest {
@@ -74,11 +74,11 @@ fa-icon {
   color: variables.$grey;
 }
 
-.icon-tram {
+.icon-polterabend {
   top: 80px;
-  left: 60px;
+  left: 70px;
 }
-.cableway {
+.polterabend {
   top: 114px;
   left: 44px;
   color: variables.$black;
@@ -101,7 +101,7 @@ fa-icon {
 .tanzkurs {
   top: 250px;
   left: 255px;
-  color: variables.$red;
+  color: variables.$blue;
 }
 
 .icon-musikabend {
@@ -130,6 +130,6 @@ fa-icon {
 }
 .die-toten-hosen {
   top: 160px;
-  left: 160px;
+  left: 155px;
   color: variables.$white;
 }

@@ -1,10 +1,10 @@
 @use 'sass:color';
 
 $white: #f3f4f6;
-$grey: color.scale($white, $lightness: -20%);
+$grey: #d0d8da;
 $black: #0c0b09;
 
-$red-dark: #812122;
-$red: #b9332a;
+$blue-dark: #428dd3;
+$blue: #64cbce;
 $green: #658965;
-$green-dark: #1d4431;
+$green-dark: #38645d;
